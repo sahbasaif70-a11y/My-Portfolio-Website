@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sahba Saif Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Text&family=Inter:wght@400;500;600&display=swap">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<header><div class="wrap nav">
+ <a class="brand serif" href="#home"><span class="logo">SS</span>Sahba Saif ✨</a>
+ <nav id="links" aria-label="Main">
+  <a href="#home" class="on">⌂ Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+ </nav>
+ <button class="btn" id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+ <button class="btn" id="theme" aria-label="Light ya dark theme">☀ ☾</button>
+ <button class="btn" id="talk">Let's Talk ➤</button>
+</div></header>
+
+<main class="wrap">
+ <section class="hero" id="home">
+  <div class="intro">
+   <span class="chip">👋 <span id="greet">Hello</span>, I'm ✨</span>
+   <h1>Sahba <span>Saif</span></h1>
+   <div class="role serif" aria-label="Full Stack, Android &amp; AI Developer"><span id="typed">Full Stack, Android &amp; AI Developer</span><span class="caret"></span></div>
+   <p>I build modern, responsive and scalable web &amp; mobile applications with a passion for technology and innovation.</p>
+   <div class="row"><a class="btn fill" href="#projects">View My Projects →</a><button class="btn" data-link="cv">Download CV ⤓</button></div>
+   <div class="row">
+    <button class="soc" data-link="github" aria-label="GitHub"><img class="gh" src="assets/icons/github.svg" alt=""></button>
+    <button class="soc" data-link="linkedin" aria-label="LinkedIn"><b>in</b></button>
+    <button class="soc" data-link="email" aria-label="Email">✉</button>
+    <a href="#about" style="color:var(--mute);font-size:14px">↓ Explore More</a>
+   </div>
+   <div class="live"><span class="dot"></span><div><b id="clock">--:--:--</b><br><span id="date">Pakistan time</span></div></div>
+  </div>
+  <div class="portrait">
+   <div class="frame" style="aspect-ratio:1196/1252">
+    <img id="photo" src="assets/hero.jpg" alt="Sahba Saif, Full Stack, Android aur AI Developer, hijab mein, robot aur kitabon ke saath">
+    <button class="hot" data-link="github" aria-label="GitHub" style="left:32.11%;top:90.58%;width:6.52%;height:6.23%"></button><button class="hot" data-link="linkedin" aria-label="LinkedIn" style="left:41.05%;top:90.42%;width:6.35%;height:6.23%"></button><button class="hot" data-link="email" aria-label="Email" style="left:50.00%;top:90.58%;width:6.52%;height:6.23%"></button><button class="hot" data-link="cv" aria-label="Download CV" style="left:59.20%;top:90.58%;width:6.52%;height:6.23%"></button><button class="hot" data-link="email" aria-label="Let's Connect" style="left:4.52%;top:90.89%;width:16.56%;height:3.75%"></button>
+    <i class="spark" style="left:34%;top:5%">✦</i><i class="spark" style="left:76%;top:12%;animation-delay:.7s">✦</i><i class="spark" style="left:12%;top:61%;animation-delay:1.4s">✦</i><i class="spark" style="left:90%;top:48%;animation-delay:2s">✦</i>
+    <i class="heart" style="left:84%;top:46%">💜</i><i class="heart" style="left:28%;top:34%;animation-delay:2.5s">💙</i>
+   </div>
+  </div>
+  <aside class="chat" aria-label="Chat assistant">
+   <button id="avatar" aria-label="Chat kholein"><span class="bot"><i></i><i></i></span><img id="chibi" alt="" hidden></button>
+   <div id="box">
+    <div class="bubble">Hi there! 👋<br>How can I help you today?<button id="close" aria-label="Chat band karein">×</button></div>
+    <div id="log" aria-live="polite" hidden></div>
+    <button class="q">Tell me about you ✨</button><button class="q">Show your projects 💻</button><button class="q">Download CV 📄</button><button class="q">Contact you ✉️</button>
+    <form class="send" id="form"><input id="msg" placeholder="Type a message..." aria-label="Message" autocomplete="off"><button aria-label="Send">➤</button></form>
+   </div>
+  </aside>
+ </section>
+
+ <div class="panel about">
+  <section id="about">
+   <h2><i>✧</i> About Me</h2>
+   <p>I am a BS IT graduate with a strong interest in Development, including Web, Android and AI. I enjoy turning ideas into impactful digital solutions and always strive to learn more.</p>
+   <button class="btn" id="more">Know More →</button>
+  </section>
+  <div class="art" aria-hidden="true"><div class="ring"></div><div class="laptop"><div class="screen">&lt;/&gt;</div><div class="base"></div></div></div>
+  <section class="skills" id="skills">
+   <h2><i>&lt;/&gt;</i> My Skills</h2>
+   <div class="grid5">
+    <div class="sk"><img src="assets/icons/react.svg" alt="">React.js</div><div class="sk"><img src="assets/icons/kotlin.svg" alt="">Kotlin</div><div class="sk"><img src="assets/icons/javascript.svg" alt="">JavaScript</div><div class="sk"><img src="assets/icons/python.svg" alt="">Python</div><div class="sk"><img src="assets/icons/firebase.svg" alt="">Firebase</div>
+    <div class="sk"><img src="assets/icons/mysql.svg" alt="">MySQL</div><div class="sk"><img src="assets/icons/tailwindcss.svg" alt="">Tailwind CSS</div><div class="sk"><img class="gh" src="assets/icons/github.svg" alt="">Git &amp; GitHub</div><div class="sk"><em>🤖</em>AI / CrewAI</div><div class="sk"><em>⊕</em>More+</div>
+   </div>
+  </section>
+ </div>
+
+ <section id="projects">
+  <div class="head"><h2><i>🗂</i> Featured Projects</h2><button class="btn" id="all">View All Projects →</button></div>
+  <div class="showcase">
+   <div class="projects" id="grid"></div>
+   <div class="sleep">
+    <div class="girl"><img src="assets/sleep.png" alt="Sitare ko pakar kar soti hui cartoon girl"><span class="z" aria-hidden="true">z</span><span class="z" aria-hidden="true">z</span><span class="z" aria-hidden="true">Z</span></div>
+    <span class="chip">Dream big,<br>Code bigger! ♡</span>
+   </div>
+  </div>
+  <p id="status" class="status" role="status"></p>
+ </section>
+
+ <div class="two">
+  <section class="panel" id="experience"><h2><i>💼</i> Experience</h2><div id="exp"><p>Experience details coming soon.</p></div></section>
+  <section class="panel" id="certifications"><h2><i>🎓</i> Certifications</h2><div id="cert"><p>Certification details coming soon.</p></div></section>
+ </div>
+</main>
+
+<footer id="contact"><div class="wrap foot">
+ <span>Let's Build Something Amazing Together ✨</span>
+ <button class="btn" data-link="email">✉ sahbasaif70@gmail.com</button>
+ <span>📍 Muridke, Pakistan</span>
+ <span class="row"><button class="soc" data-link="github" aria-label="GitHub"><img class="gh" src="assets/icons/github.svg" alt=""></button><button class="soc" data-link="linkedin" aria-label="LinkedIn"><b>in</b></button></span>
+ <button class="btn fill" id="hire">Hire Me →</button>
+</div></footer>
+
+<button id="up" aria-label="Upar jayein">↑</button>
+<dialog id="dlg"><h2 id="dt"></h2><p id="dd"></p><div class="row"><button class="btn fill" id="da">Copy email</button><button class="btn" id="dc">Close</button></div></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
